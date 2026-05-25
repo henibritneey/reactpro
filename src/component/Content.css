@@ -1,0 +1,77 @@
+
+body{
+  margin:0;
+  padding:0;
+  font-family:Arial, sans-serif;
+  background:#f4f6f9;
+}
+.wrapper{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:40px 20px;
+  background:linear-gradient(to right,#eef2f7,#dfe9f3);
+}
+.card{
+  width:700px;
+  background:white;
+  border-radius:15px;
+  padding:25px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+.card img{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+  border-radius:12px;
+  margin-bottom:20px;
+}
+.card h2{
+  text-align:center;
+  color:#f00f0f;
+  margin-bottom:25px;
+}
+.card h3{
+  color:#ee2233;
+  margin-top:18px;
+  margin-bottom:5px;
+  font-size:18px;
+}
+.card p{
+  color:#444;
+  line-height:1.7;
+  background:#f8f9fb;
+  padding:10px;
+  border-radius:8px;
+}
+.btn-box{
+  display:flex;
+  gap:15px;
+  justify-content:center;
+  margin-top:30px;
+}
+.btn-box button{
+  padding:12px 20px;
+  border:none;
+  border-radius:8px;
+  background:#f00f0f;
+  color:white;
+  font-size:15px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.btn-box button:hover{
+  background:#ff1616;
+}
+
+
+.connect-btn{
+  background:#287fa7;
+}
+
+.connect-btn:hover{
+  background:#3466c4;
+}
+
